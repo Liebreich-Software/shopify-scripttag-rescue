@@ -1,0 +1,21 @@
+vendor_key,vendor_label,kind,risk,asyncload_stores,asyncload_pct,ci95_low,ci95_high,any_legacy_stores,any_legacy_pct,migration_path
+unknown_scripttag,Third-Party Shopify App ScriptTag,ui_or_analytics,HIGH,65,84.4,74.7,90.9,65,84.4,Check app vendor docs: switch tracking to Web Pixel or UI widget to Theme App Embed
+attentive,Attentive SMS & Onsite Tag,hybrid_tracking,MODERATE,17,22.1,14.3,32.5,19,24.7,Attentive Theme App Embed (popups) + Attentive Customer Events Web Pixel (checkout events)
+gorgias,Gorgias Chat Widget,ui_widget,HIGH,15,19.5,12.2,29.7,25,32.5,Gorgias Theme App Embed (requires DOM; do NOT paste into Customer Events)
+yotpo,Yotpo Reviews / Loyalty,ui_widget,MODERATE,11,14.3,8.2,23.8,20,26.0,Yotpo Theme App Embed / App Blocks (UI widget cannot run in Web Pixel)
+recharge,Recharge Subscriptions,ui_widget,HIGH,9,11.7,6.3,20.7,10,13.0,Recharge Theme App Embed + Checkout UI Extensions
+rebuy,Rebuy Smart Cart / Upsell,ui_widget,HIGH,7,9.1,4.5,17.6,15,19.5,Rebuy Theme App Embed (verify cart drawer app block active)
+klaviyo,Klaviyo Onsite / Tracking,hybrid_tracking,MODERATE,6,7.8,3.6,16.0,58,75.3,Klaviyo App Embed (forms) + Klaviyo Customer Events Web Pixel (checkout events)
+signifyd,Signifyd Fraud Protection,ui_or_analytics,HIGH,4,5.2,2.0,12.6,4,5.2,Signifyd Shopify App Embed / Server-Side Webhook Integration (Checkout Extensibility)
+ga4_gads,Google Ads / GA4 / GTM,tracking_pixel,CRITICAL,0,0.0,0.0,4.8,40,51.9,Google & YouTube App or Consent-Gated Web Pixel (Consent Mode v2)
+bing_uet,Microsoft Advertising UET,tracking_pixel,CRITICAL,0,0.0,0.0,4.8,15,19.5,"Customer Events Web Pixel (`uetq.push('event', 'purchase', ...)`)"
+meta_pixel,Meta / Facebook Pixel,tracking_pixel,CRITICAL,0,0.0,0.0,4.8,12,15.6,Customer Events Web Pixel (`analytics.subscribe` + Meta CAPI / Sales Channel)
+pinterest_tag,Pinterest Tag,tracking_pixel,CRITICAL,0,0.0,0.0,4.8,7,9.1,Pinterest App or Customer Events Web Pixel (`checkout`)
+tiktok_pixel,TikTok Pixel,tracking_pixel,CRITICAL,0,0.0,0.0,4.8,6,7.8,TikTok Sales Channel or Customer Events Web Pixel (`CompletePayment`)
+omnisend,Omnisend Tracking / Forms,hybrid_tracking,MODERATE,0,0.0,0.0,4.8,5,6.5,Omnisend Theme App Embed + Customer Events Pixel
+reddit_pixel,Reddit Pixel,tracking_pixel,CRITICAL,0,0.0,0.0,4.8,3,3.9,"Customer Events Web Pixel (`rdt('track', 'Purchase', ...)`)"
+zendesk,Zendesk Web Widget,ui_widget,MODERATE,0,0.0,0.0,4.8,3,3.9,Zendesk Theme App Embed or Custom Theme Liquid snippet
+yottaa,Yottaa eCommerce Acceleration,ui_or_analytics,MODERATE,0,0.0,0.0,4.8,2,2.6,Yottaa Theme App Embed / CDN integration (remove legacy ScriptTag loader)
+judgeme,Judge.me Product Reviews,ui_widget,MODERATE,0,0.0,0.0,4.8,1,1.3,Judge.me Theme App Embed (Theme Editor -> App embeds)
+refersion,Refersion Affiliate Tracking,tracking_pixel,CRITICAL,0,0.0,0.0,4.8,1,1.3,Refersion Customer Events Web Pixel (`checkout_completed` + orderId dedup)
+snap_pixel,Snapchat Pixel,tracking_pixel,CRITICAL,0,0.0,0.0,4.8,1,1.3,Snapchat Ads App or Customer Events Web Pixel (`PURCHASE`)

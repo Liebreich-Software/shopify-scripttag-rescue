@@ -71,6 +71,38 @@ class TestScriptTagRescueOSS(unittest.TestCase):
             self.assertIn("visitorConsentCollected", txt, fp.name)
             self.assertIn("checkout_completed", txt, fp.name)
 
+    def test_extinction_index_2027_vendor_patterns_match(self) -> None:
+        html = r"""<!doctype html><html><head>
+          <script>Shopify.shop = "example-store.myshopify.com";</script>
+          <script>
+            var urls = [
+              "https:\/\/crossborder-integration.global-e.com\/resources\/js\/app",
+              "https:\/\/id-shop.govx.com\/app\/example.js",
+              "https:\/\/services.nofraud.com\/script.js",
+              "https:\/\/tag.rmp.rakuten.com\/123.ct.js",
+              "https:\/\/str.rise-ai.com\/loader.js",
+              "https:\/\/intg.snapchat.com\/shopify\/scevent.js",
+              "https:\/\/backinstock.useamp.com\/widget.js",
+              "https:\/\/beacon.riskified.com\/?shop=example-store.myshopify.com",
+              "https:\/\/container.pepperjam.com\/123.js",
+              "https:\/\/widgets.automizely.com\/widget.js",
+              "https:\/\/api.socialsnowball.io\/js\/le.js",
+              "https:\/\/ecommplugins-scripts.trustpilot.com\/v2.1\/js\/header.min.js",
+              "https:\/\/static.shareasale.com\/json\/shopify\/deduplication.js",
+              "https:\/\/shopify-widget.route.com\/widget.js"
+            ];
+          </script>
+        </head><body class="shopify-section"></body></html>"""
+        res = sc.analyze_html(html, "https://example-store.myshopify.com/", today=dt.date(2026, 12, 30))
+        keys = {f["vendorKey"] for f in res["findings"]}
+        expected = {
+            "global_e", "govx", "nofraud", "rakuten", "rise_ai", "snap_pixel",
+            "useamp_backinstock", "riskified", "pepperjam", "automizely",
+            "social_snowball", "trustpilot", "shareasale", "route",
+        }
+        self.assertTrue(expected.issubset(keys), f"Missing: {expected - keys}")
+        self.assertNotIn("unknown_scripttag", keys)
+
 
 if __name__ == "__main__":
     unittest.main()

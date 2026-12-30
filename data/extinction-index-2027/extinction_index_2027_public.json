@@ -1,0 +1,2164 @@
+{
+  "title": "The March 1, 2027 Shopify ScriptTag Extinction Index",
+  "scanDateUtc": "2026-12-30T22:04:23Z",
+  "cutoffDate": "2027-03-01",
+  "daysUntilCutoff": 61,
+  "engine": "Liebreich shopify_scripttag_rescue (29-vendor catalog, SSRF-hardened read-only GET)",
+  "funnel": {
+    "uniqueSeedCandidates": 545,
+    "outcomes": {
+      "shopify_ssr": 77,
+      "non_shopify_or_headless": 120,
+      "blocked_challenge": 317,
+      "network_or_timeout": 23,
+      "http_error_or_empty": 8
+    },
+    "confirmedShopifySsr": 77
+  },
+  "headlines": {
+    "storesWithAsyncLoadScriptTags": 65,
+    "asyncLoadExposurePct": 84.4,
+    "asyncLoadCi95Pct": [
+      74.7,
+      90.9
+    ],
+    "avgAsyncLoadTagsPerExposedStore": 6.58,
+    "storesWithAsyncLoadAndCriticalPixel": 37,
+    "storesWithAnyLegacySignal": 77,
+    "anyLegacyExposurePct": 100.0,
+    "anyLegacyCi95Pct": [
+      95.2,
+      100.0
+    ],
+    "storesWithWebPixelsManager": 71,
+    "webPixelsManagerPct": 92.2,
+    "storesWithBothWebPixelsAndLegacyAsyncLoad": 65,
+    "dualStackPct": 84.4,
+    "totalAsyncLoadScriptTagInstances": 428,
+    "gradeDistribution": {
+      "B": 4,
+      "C": 4,
+      "D": 16,
+      "F": 53
+    }
+  },
+  "byCategory": [
+    {
+      "category": "Apparel",
+      "shopifyStores": 22,
+      "withAsyncLoad": 15,
+      "asyncLoadPct": 68.2
+    },
+    {
+      "category": "Food",
+      "shopifyStores": 9,
+      "withAsyncLoad": 6,
+      "asyncLoadPct": 66.7
+    },
+    {
+      "category": "Footwear",
+      "shopifyStores": 9,
+      "withAsyncLoad": 9,
+      "asyncLoadPct": 100.0
+    },
+    {
+      "category": "Beauty",
+      "shopifyStores": 7,
+      "withAsyncLoad": 7,
+      "asyncLoadPct": 100.0
+    },
+    {
+      "category": "Home",
+      "shopifyStores": 7,
+      "withAsyncLoad": 7,
+      "asyncLoadPct": 100.0
+    },
+    {
+      "category": "Jewelry",
+      "shopifyStores": 5,
+      "withAsyncLoad": 5,
+      "asyncLoadPct": 100.0
+    },
+    {
+      "category": "Tech",
+      "shopifyStores": 5,
+      "withAsyncLoad": 5,
+      "asyncLoadPct": 100.0
+    },
+    {
+      "category": "Fitness",
+      "shopifyStores": 4,
+      "withAsyncLoad": 3,
+      "asyncLoadPct": 75.0
+    },
+    {
+      "category": "Outdoor",
+      "shopifyStores": 4,
+      "withAsyncLoad": 3,
+      "asyncLoadPct": 75.0
+    },
+    {
+      "category": "Stationery",
+      "shopifyStores": 2,
+      "withAsyncLoad": 2,
+      "asyncLoadPct": 100.0
+    },
+    {
+      "category": "Eyewear",
+      "shopifyStores": 1,
+      "withAsyncLoad": 1,
+      "asyncLoadPct": 100.0
+    },
+    {
+      "category": "Kids",
+      "shopifyStores": 1,
+      "withAsyncLoad": 1,
+      "asyncLoadPct": 100.0
+    },
+    {
+      "category": "Pets",
+      "shopifyStores": 1,
+      "withAsyncLoad": 1,
+      "asyncLoadPct": 100.0
+    }
+  ],
+  "byRegion": [
+    {
+      "region": "US",
+      "shopifyStores": 52,
+      "withAsyncLoad": 47,
+      "asyncLoadPct": 90.4
+    },
+    {
+      "region": "DE",
+      "shopifyStores": 9,
+      "withAsyncLoad": 6,
+      "asyncLoadPct": 66.7
+    },
+    {
+      "region": "UK",
+      "shopifyStores": 8,
+      "withAsyncLoad": 6,
+      "asyncLoadPct": 75.0
+    },
+    {
+      "region": "EU",
+      "shopifyStores": 4,
+      "withAsyncLoad": 2,
+      "asyncLoadPct": 50.0
+    },
+    {
+      "region": "CA",
+      "shopifyStores": 3,
+      "withAsyncLoad": 3,
+      "asyncLoadPct": 100.0
+    },
+    {
+      "region": "AU",
+      "shopifyStores": 1,
+      "withAsyncLoad": 1,
+      "asyncLoadPct": 100.0
+    }
+  ],
+  "vendors": [
+    {
+      "vendorKey": "unknown_scripttag",
+      "vendorLabel": "Third-Party Shopify App ScriptTag",
+      "kind": "ui_or_analytics",
+      "risk": "HIGH",
+      "asyncLoadStores": 65,
+      "asyncLoadPct": 84.4,
+      "asyncLoadCi95": [
+        74.7,
+        90.9
+      ],
+      "anyLegacyStores": 65,
+      "anyLegacyPct": 84.4,
+      "replacement": "Check app vendor docs: switch tracking to Web Pixel or UI widget to Theme App Embed"
+    },
+    {
+      "vendorKey": "attentive",
+      "vendorLabel": "Attentive SMS & Onsite Tag",
+      "kind": "hybrid_tracking",
+      "risk": "MODERATE",
+      "asyncLoadStores": 17,
+      "asyncLoadPct": 22.1,
+      "asyncLoadCi95": [
+        14.3,
+        32.5
+      ],
+      "anyLegacyStores": 19,
+      "anyLegacyPct": 24.7,
+      "replacement": "Attentive Theme App Embed (popups) + Attentive Customer Events Web Pixel (checkout events)"
+    },
+    {
+      "vendorKey": "gorgias",
+      "vendorLabel": "Gorgias Chat Widget",
+      "kind": "ui_widget",
+      "risk": "HIGH",
+      "asyncLoadStores": 15,
+      "asyncLoadPct": 19.5,
+      "asyncLoadCi95": [
+        12.2,
+        29.7
+      ],
+      "anyLegacyStores": 25,
+      "anyLegacyPct": 32.5,
+      "replacement": "Gorgias Theme App Embed (requires DOM; do NOT paste into Customer Events)"
+    },
+    {
+      "vendorKey": "yotpo",
+      "vendorLabel": "Yotpo Reviews / Loyalty",
+      "kind": "ui_widget",
+      "risk": "MODERATE",
+      "asyncLoadStores": 11,
+      "asyncLoadPct": 14.3,
+      "asyncLoadCi95": [
+        8.2,
+        23.8
+      ],
+      "anyLegacyStores": 20,
+      "anyLegacyPct": 26.0,
+      "replacement": "Yotpo Theme App Embed / App Blocks (UI widget cannot run in Web Pixel)"
+    },
+    {
+      "vendorKey": "recharge",
+      "vendorLabel": "Recharge Subscriptions",
+      "kind": "ui_widget",
+      "risk": "HIGH",
+      "asyncLoadStores": 9,
+      "asyncLoadPct": 11.7,
+      "asyncLoadCi95": [
+        6.3,
+        20.7
+      ],
+      "anyLegacyStores": 10,
+      "anyLegacyPct": 13.0,
+      "replacement": "Recharge Theme App Embed + Checkout UI Extensions"
+    },
+    {
+      "vendorKey": "rebuy",
+      "vendorLabel": "Rebuy Smart Cart / Upsell",
+      "kind": "ui_widget",
+      "risk": "HIGH",
+      "asyncLoadStores": 7,
+      "asyncLoadPct": 9.1,
+      "asyncLoadCi95": [
+        4.5,
+        17.6
+      ],
+      "anyLegacyStores": 15,
+      "anyLegacyPct": 19.5,
+      "replacement": "Rebuy Theme App Embed (verify cart drawer app block active)"
+    },
+    {
+      "vendorKey": "klaviyo",
+      "vendorLabel": "Klaviyo Onsite / Tracking",
+      "kind": "hybrid_tracking",
+      "risk": "MODERATE",
+      "asyncLoadStores": 6,
+      "asyncLoadPct": 7.8,
+      "asyncLoadCi95": [
+        3.6,
+        16.0
+      ],
+      "anyLegacyStores": 58,
+      "anyLegacyPct": 75.3,
+      "replacement": "Klaviyo App Embed (forms) + Klaviyo Customer Events Web Pixel (checkout events)"
+    },
+    {
+      "vendorKey": "signifyd",
+      "vendorLabel": "Signifyd Fraud Protection",
+      "kind": "ui_or_analytics",
+      "risk": "HIGH",
+      "asyncLoadStores": 4,
+      "asyncLoadPct": 5.2,
+      "asyncLoadCi95": [
+        2.0,
+        12.6
+      ],
+      "anyLegacyStores": 4,
+      "anyLegacyPct": 5.2,
+      "replacement": "Signifyd Shopify App Embed / Server-Side Webhook Integration (Checkout Extensibility)"
+    },
+    {
+      "vendorKey": "ga4_gads",
+      "vendorLabel": "Google Ads / GA4 / GTM",
+      "kind": "tracking_pixel",
+      "risk": "CRITICAL",
+      "asyncLoadStores": 0,
+      "asyncLoadPct": 0.0,
+      "asyncLoadCi95": [
+        0.0,
+        4.8
+      ],
+      "anyLegacyStores": 40,
+      "anyLegacyPct": 51.9,
+      "replacement": "Google & YouTube App or Consent-Gated Web Pixel (Consent Mode v2)"
+    },
+    {
+      "vendorKey": "bing_uet",
+      "vendorLabel": "Microsoft Advertising UET",
+      "kind": "tracking_pixel",
+      "risk": "CRITICAL",
+      "asyncLoadStores": 0,
+      "asyncLoadPct": 0.0,
+      "asyncLoadCi95": [
+        0.0,
+        4.8
+      ],
+      "anyLegacyStores": 15,
+      "anyLegacyPct": 19.5,
+      "replacement": "Customer Events Web Pixel (`uetq.push('event', 'purchase', ...)`)"
+    },
+    {
+      "vendorKey": "meta_pixel",
+      "vendorLabel": "Meta / Facebook Pixel",
+      "kind": "tracking_pixel",
+      "risk": "CRITICAL",
+      "asyncLoadStores": 0,
+      "asyncLoadPct": 0.0,
+      "asyncLoadCi95": [
+        0.0,
+        4.8
+      ],
+      "anyLegacyStores": 12,
+      "anyLegacyPct": 15.6,
+      "replacement": "Customer Events Web Pixel (`analytics.subscribe` + Meta CAPI / Sales Channel)"
+    },
+    {
+      "vendorKey": "pinterest_tag",
+      "vendorLabel": "Pinterest Tag",
+      "kind": "tracking_pixel",
+      "risk": "CRITICAL",
+      "asyncLoadStores": 0,
+      "asyncLoadPct": 0.0,
+      "asyncLoadCi95": [
+        0.0,
+        4.8
+      ],
+      "anyLegacyStores": 7,
+      "anyLegacyPct": 9.1,
+      "replacement": "Pinterest App or Customer Events Web Pixel (`checkout`)"
+    },
+    {
+      "vendorKey": "tiktok_pixel",
+      "vendorLabel": "TikTok Pixel",
+      "kind": "tracking_pixel",
+      "risk": "CRITICAL",
+      "asyncLoadStores": 0,
+      "asyncLoadPct": 0.0,
+      "asyncLoadCi95": [
+        0.0,
+        4.8
+      ],
+      "anyLegacyStores": 6,
+      "anyLegacyPct": 7.8,
+      "replacement": "TikTok Sales Channel or Customer Events Web Pixel (`CompletePayment`)"
+    },
+    {
+      "vendorKey": "omnisend",
+      "vendorLabel": "Omnisend Tracking / Forms",
+      "kind": "hybrid_tracking",
+      "risk": "MODERATE",
+      "asyncLoadStores": 0,
+      "asyncLoadPct": 0.0,
+      "asyncLoadCi95": [
+        0.0,
+        4.8
+      ],
+      "anyLegacyStores": 5,
+      "anyLegacyPct": 6.5,
+      "replacement": "Omnisend Theme App Embed + Customer Events Pixel"
+    },
+    {
+      "vendorKey": "reddit_pixel",
+      "vendorLabel": "Reddit Pixel",
+      "kind": "tracking_pixel",
+      "risk": "CRITICAL",
+      "asyncLoadStores": 0,
+      "asyncLoadPct": 0.0,
+      "asyncLoadCi95": [
+        0.0,
+        4.8
+      ],
+      "anyLegacyStores": 3,
+      "anyLegacyPct": 3.9,
+      "replacement": "Customer Events Web Pixel (`rdt('track', 'Purchase', ...)`)"
+    },
+    {
+      "vendorKey": "zendesk",
+      "vendorLabel": "Zendesk Web Widget",
+      "kind": "ui_widget",
+      "risk": "MODERATE",
+      "asyncLoadStores": 0,
+      "asyncLoadPct": 0.0,
+      "asyncLoadCi95": [
+        0.0,
+        4.8
+      ],
+      "anyLegacyStores": 3,
+      "anyLegacyPct": 3.9,
+      "replacement": "Zendesk Theme App Embed or Custom Theme Liquid snippet"
+    },
+    {
+      "vendorKey": "yottaa",
+      "vendorLabel": "Yottaa eCommerce Acceleration",
+      "kind": "ui_or_analytics",
+      "risk": "MODERATE",
+      "asyncLoadStores": 0,
+      "asyncLoadPct": 0.0,
+      "asyncLoadCi95": [
+        0.0,
+        4.8
+      ],
+      "anyLegacyStores": 2,
+      "anyLegacyPct": 2.6,
+      "replacement": "Yottaa Theme App Embed / CDN integration (remove legacy ScriptTag loader)"
+    },
+    {
+      "vendorKey": "judgeme",
+      "vendorLabel": "Judge.me Product Reviews",
+      "kind": "ui_widget",
+      "risk": "MODERATE",
+      "asyncLoadStores": 0,
+      "asyncLoadPct": 0.0,
+      "asyncLoadCi95": [
+        0.0,
+        4.8
+      ],
+      "anyLegacyStores": 1,
+      "anyLegacyPct": 1.3,
+      "replacement": "Judge.me Theme App Embed (Theme Editor -> App embeds)"
+    },
+    {
+      "vendorKey": "refersion",
+      "vendorLabel": "Refersion Affiliate Tracking",
+      "kind": "tracking_pixel",
+      "risk": "CRITICAL",
+      "asyncLoadStores": 0,
+      "asyncLoadPct": 0.0,
+      "asyncLoadCi95": [
+        0.0,
+        4.8
+      ],
+      "anyLegacyStores": 1,
+      "anyLegacyPct": 1.3,
+      "replacement": "Refersion Customer Events Web Pixel (`checkout_completed` + orderId dedup)"
+    },
+    {
+      "vendorKey": "snap_pixel",
+      "vendorLabel": "Snapchat Pixel",
+      "kind": "tracking_pixel",
+      "risk": "CRITICAL",
+      "asyncLoadStores": 0,
+      "asyncLoadPct": 0.0,
+      "asyncLoadCi95": [
+        0.0,
+        4.8
+      ],
+      "anyLegacyStores": 1,
+      "anyLegacyPct": 1.3,
+      "replacement": "Snapchat Ads App or Customer Events Web Pixel (`PURCHASE`)"
+    }
+  ],
+  "topUncatalogedAsyncLoadHosts": [
+    {
+      "host": "cdn.shopify.com",
+      "storeCount": 37
+    },
+    {
+      "host": "media.9gtb.com",
+      "storeCount": 15
+    },
+    {
+      "host": "crossborder-integration.global-e.com",
+      "storeCount": 13
+    },
+    {
+      "host": "s3.eu-west-1.amazonaws.com",
+      "storeCount": 12
+    },
+    {
+      "host": "dr4qe3ddw9y32.cloudfront.net",
+      "storeCount": 12
+    },
+    {
+      "host": "id-shop.govx.com",
+      "storeCount": 8
+    },
+    {
+      "host": "unpkg.com",
+      "storeCount": 7
+    },
+    {
+      "host": "services.nofraud.com",
+      "storeCount": 7
+    },
+    {
+      "host": "tag.rmp.rakuten.com",
+      "storeCount": 7
+    },
+    {
+      "host": "str.rise-ai.com",
+      "storeCount": 7
+    },
+    {
+      "host": "strn.rise-ai.com",
+      "storeCount": 7
+    },
+    {
+      "host": "intg.snapchat.com",
+      "storeCount": 6
+    },
+    {
+      "host": "backinstock.useamp.com",
+      "storeCount": 6
+    },
+    {
+      "host": "beacon.riskified.com",
+      "storeCount": 5
+    },
+    {
+      "host": "container.pepperjam.com",
+      "storeCount": 5
+    },
+    {
+      "host": "pc-quiz.s3.us-east-2.amazonaws.com",
+      "storeCount": 5
+    },
+    {
+      "host": "widgets.automizely.com",
+      "storeCount": 5
+    },
+    {
+      "host": "shopify.rakutenadvertising.io",
+      "storeCount": 4
+    },
+    {
+      "host": "static-resources.botnot.io",
+      "storeCount": 4
+    },
+    {
+      "host": "storage.googleapis.com",
+      "storeCount": 4
+    },
+    {
+      "host": "api.socialsnowball.io",
+      "storeCount": 4
+    },
+    {
+      "host": "ecommplugins-scripts.trustpilot.com",
+      "storeCount": 4
+    },
+    {
+      "host": "ecommplugins-trustboxsettings.trustpilot.com",
+      "storeCount": 4
+    },
+    {
+      "host": "static.shareasale.com",
+      "storeCount": 4
+    },
+    {
+      "host": "shopify-widget.route.com",
+      "storeCount": 4
+    }
+  ],
+  "limitations": [
+    "Initial SSR homepage HTML only — no headless JS execution, no authenticated checkout/Thank-You pages.",
+    "Cloudflare/anti-bot-challenged storefronts are cleanly skipped (never bypassed) and counted under blocked_challenge.",
+    "Headless Shopify Hydrogen/Oxygen stores do not emit classic Liquid `asyncLoad` ScriptTags and appear under non_shopify_or_headless.",
+    "Individual merchants are fully anonymized (`SHOP-001..N`); this index evaluates app-ecosystem migration readiness, not specific merchant compliance."
+  ],
+  "anonymizedRecords": [
+    {
+      "id": "SHOP-001",
+      "category": "Apparel",
+      "region": "UK",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 7,
+      "totalLegacyFindings": 7,
+      "criticalCount": 0,
+      "survivalScore": 16,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-002",
+      "category": "Apparel",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 4,
+      "totalLegacyFindings": 5,
+      "criticalCount": 0,
+      "survivalScore": 46,
+      "grade": "D",
+      "asyncVendors": [
+        "gorgias",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "gorgias",
+        "klaviyo",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-003",
+      "category": "Footwear",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 3,
+      "totalLegacyFindings": 5,
+      "criticalCount": 0,
+      "survivalScore": 52,
+      "grade": "D",
+      "asyncVendors": [
+        "unknown_scripttag",
+        "yotpo"
+      ],
+      "allVendors": [
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-004",
+      "category": "Apparel",
+      "region": "US",
+      "hasWebPixelsManager": false,
+      "asyncLoadCount": 0,
+      "totalLegacyFindings": 1,
+      "criticalCount": 1,
+      "survivalScore": 76,
+      "grade": "D",
+      "asyncVendors": [],
+      "allVendors": [
+        "ga4_gads"
+      ]
+    },
+    {
+      "id": "SHOP-005",
+      "category": "Footwear",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 9,
+      "totalLegacyFindings": 11,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "gorgias",
+        "unknown_scripttag",
+        "yotpo"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "gorgias",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-006",
+      "category": "Apparel",
+      "region": "US",
+      "hasWebPixelsManager": false,
+      "asyncLoadCount": 0,
+      "totalLegacyFindings": 2,
+      "criticalCount": 1,
+      "survivalScore": 70,
+      "grade": "D",
+      "asyncVendors": [],
+      "allVendors": [
+        "ga4_gads",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-007",
+      "category": "Apparel",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 10,
+      "totalLegacyFindings": 14,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "ga4_gads",
+        "klaviyo",
+        "unknown_scripttag",
+        "yotpo",
+        "yottaa"
+      ]
+    },
+    {
+      "id": "SHOP-008",
+      "category": "Footwear",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 11,
+      "totalLegacyFindings": 15,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "bing_uet",
+        "klaviyo",
+        "unknown_scripttag",
+        "zendesk"
+      ]
+    },
+    {
+      "id": "SHOP-009",
+      "category": "Footwear",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 12,
+      "totalLegacyFindings": 13,
+      "criticalCount": 0,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "gorgias",
+        "klaviyo",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "gorgias",
+        "klaviyo",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-010",
+      "category": "Footwear",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 4,
+      "totalLegacyFindings": 7,
+      "criticalCount": 1,
+      "survivalScore": 16,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "meta_pixel",
+        "omnisend",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-011",
+      "category": "Apparel",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 11,
+      "totalLegacyFindings": 15,
+      "criticalCount": 3,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "bing_uet",
+        "ga4_gads",
+        "klaviyo",
+        "pinterest_tag",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-012",
+      "category": "Apparel",
+      "region": "UK",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 13,
+      "totalLegacyFindings": 16,
+      "criticalCount": 0,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "signifyd",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "klaviyo",
+        "omnisend",
+        "signifyd",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-013",
+      "category": "Apparel",
+      "region": "UK",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 13,
+      "totalLegacyFindings": 17,
+      "criticalCount": 0,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "unknown_scripttag",
+        "yotpo"
+      ],
+      "allVendors": [
+        "attentive",
+        "klaviyo",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-014",
+      "category": "Apparel",
+      "region": "DE",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 0,
+      "totalLegacyFindings": 1,
+      "criticalCount": 1,
+      "survivalScore": 76,
+      "grade": "D",
+      "asyncVendors": [],
+      "allVendors": [
+        "ga4_gads"
+      ]
+    },
+    {
+      "id": "SHOP-015",
+      "category": "Apparel",
+      "region": "DE",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 9,
+      "totalLegacyFindings": 16,
+      "criticalCount": 5,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "recharge",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "bing_uet",
+        "ga4_gads",
+        "klaviyo",
+        "meta_pixel",
+        "omnisend",
+        "pinterest_tag",
+        "recharge",
+        "tiktok_pixel",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-016",
+      "category": "Apparel",
+      "region": "DE",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 7,
+      "totalLegacyFindings": 11,
+      "criticalCount": 3,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "gorgias",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "gorgias",
+        "klaviyo",
+        "meta_pixel",
+        "tiktok_pixel",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-017",
+      "category": "Apparel",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 15,
+      "totalLegacyFindings": 18,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "gorgias",
+        "signifyd",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "gorgias",
+        "klaviyo",
+        "signifyd",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-018",
+      "category": "Apparel",
+      "region": "CA",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 2,
+      "totalLegacyFindings": 6,
+      "criticalCount": 1,
+      "survivalScore": 34,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "klaviyo",
+        "rebuy",
+        "reddit_pixel",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-019",
+      "category": "Kids",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 2,
+      "totalLegacyFindings": 6,
+      "criticalCount": 1,
+      "survivalScore": 34,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "ga4_gads",
+        "klaviyo",
+        "omnisend",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-020",
+      "category": "Beauty",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 3,
+      "totalLegacyFindings": 6,
+      "criticalCount": 0,
+      "survivalScore": 46,
+      "grade": "D",
+      "asyncVendors": [
+        "recharge",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "gorgias",
+        "klaviyo",
+        "recharge",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-021",
+      "category": "Beauty",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 5,
+      "totalLegacyFindings": 8,
+      "criticalCount": 0,
+      "survivalScore": 22,
+      "grade": "F",
+      "asyncVendors": [
+        "recharge",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "gorgias",
+        "klaviyo",
+        "recharge",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-022",
+      "category": "Beauty",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 6,
+      "totalLegacyFindings": 9,
+      "criticalCount": 0,
+      "survivalScore": 10,
+      "grade": "F",
+      "asyncVendors": [
+        "gorgias",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "gorgias",
+        "klaviyo",
+        "rebuy",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-023",
+      "category": "Beauty",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 5,
+      "totalLegacyFindings": 8,
+      "criticalCount": 0,
+      "survivalScore": 22,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "klaviyo",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-024",
+      "category": "Beauty",
+      "region": "AU",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 5,
+      "totalLegacyFindings": 8,
+      "criticalCount": 0,
+      "survivalScore": 22,
+      "grade": "F",
+      "asyncVendors": [
+        "gorgias",
+        "unknown_scripttag",
+        "yotpo"
+      ],
+      "allVendors": [
+        "gorgias",
+        "klaviyo",
+        "rebuy",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-025",
+      "category": "Beauty",
+      "region": "EU",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 11,
+      "totalLegacyFindings": 20,
+      "criticalCount": 2,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "gorgias",
+        "rebuy",
+        "unknown_scripttag",
+        "yotpo"
+      ],
+      "allVendors": [
+        "bing_uet",
+        "ga4_gads",
+        "gorgias",
+        "klaviyo",
+        "rebuy",
+        "recharge",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-026",
+      "category": "Beauty",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 14,
+      "totalLegacyFindings": 18,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "recharge",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "ga4_gads",
+        "gorgias",
+        "klaviyo",
+        "recharge",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-027",
+      "category": "Food",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 8,
+      "totalLegacyFindings": 14,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "gorgias",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "ga4_gads",
+        "gorgias",
+        "klaviyo",
+        "rebuy",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-028",
+      "category": "Home",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 2,
+      "totalLegacyFindings": 4,
+      "criticalCount": 0,
+      "survivalScore": 64,
+      "grade": "C",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "klaviyo",
+        "rebuy",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-029",
+      "category": "Home",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 5,
+      "totalLegacyFindings": 9,
+      "criticalCount": 0,
+      "survivalScore": 16,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "gorgias",
+        "klaviyo",
+        "rebuy",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-030",
+      "category": "Home",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 4,
+      "totalLegacyFindings": 6,
+      "criticalCount": 0,
+      "survivalScore": 40,
+      "grade": "D",
+      "asyncVendors": [
+        "attentive",
+        "unknown_scripttag",
+        "yotpo"
+      ],
+      "allVendors": [
+        "attentive",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-031",
+      "category": "Home",
+      "region": "CA",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 6,
+      "totalLegacyFindings": 8,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "klaviyo",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-032",
+      "category": "Home",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 3,
+      "totalLegacyFindings": 4,
+      "criticalCount": 1,
+      "survivalScore": 40,
+      "grade": "D",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "meta_pixel",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-033",
+      "category": "Home",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 6,
+      "totalLegacyFindings": 10,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "recharge",
+        "unknown_scripttag",
+        "yotpo"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "gorgias",
+        "klaviyo",
+        "recharge",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-034",
+      "category": "Home",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 3,
+      "totalLegacyFindings": 8,
+      "criticalCount": 1,
+      "survivalScore": 16,
+      "grade": "F",
+      "asyncVendors": [
+        "signifyd",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "gorgias",
+        "klaviyo",
+        "rebuy",
+        "signifyd",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-035",
+      "category": "Fitness",
+      "region": "DE",
+      "hasWebPixelsManager": false,
+      "asyncLoadCount": 0,
+      "totalLegacyFindings": 3,
+      "criticalCount": 1,
+      "survivalScore": 64,
+      "grade": "D",
+      "asyncVendors": [],
+      "allVendors": [
+        "ga4_gads",
+        "yotpo",
+        "zendesk"
+      ]
+    },
+    {
+      "id": "SHOP-036",
+      "category": "Fitness",
+      "region": "DE",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 1,
+      "totalLegacyFindings": 2,
+      "criticalCount": 0,
+      "survivalScore": 82,
+      "grade": "B",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "klaviyo",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-037",
+      "category": "Food",
+      "region": "DE",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 4,
+      "totalLegacyFindings": 8,
+      "criticalCount": 3,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "bing_uet",
+        "ga4_gads",
+        "klaviyo",
+        "meta_pixel",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-038",
+      "category": "Food",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 10,
+      "totalLegacyFindings": 12,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "recharge",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "klaviyo",
+        "recharge",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-039",
+      "category": "Food",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 0,
+      "totalLegacyFindings": 2,
+      "criticalCount": 1,
+      "survivalScore": 70,
+      "grade": "D",
+      "asyncVendors": [],
+      "allVendors": [
+        "bing_uet",
+        "klaviyo"
+      ]
+    },
+    {
+      "id": "SHOP-040",
+      "category": "Food",
+      "region": "US",
+      "hasWebPixelsManager": false,
+      "asyncLoadCount": 0,
+      "totalLegacyFindings": 2,
+      "criticalCount": 1,
+      "survivalScore": 70,
+      "grade": "D",
+      "asyncVendors": [],
+      "allVendors": [
+        "ga4_gads",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-041",
+      "category": "Food",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 5,
+      "totalLegacyFindings": 8,
+      "criticalCount": 0,
+      "survivalScore": 22,
+      "grade": "F",
+      "asyncVendors": [
+        "klaviyo",
+        "rebuy",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "gorgias",
+        "klaviyo",
+        "rebuy",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-042",
+      "category": "Food",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 5,
+      "totalLegacyFindings": 7,
+      "criticalCount": 0,
+      "survivalScore": 28,
+      "grade": "F",
+      "asyncVendors": [
+        "rebuy",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "gorgias",
+        "klaviyo",
+        "rebuy",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-043",
+      "category": "Food",
+      "region": "EU",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 0,
+      "totalLegacyFindings": 1,
+      "criticalCount": 0,
+      "survivalScore": 94,
+      "grade": "B",
+      "asyncVendors": [],
+      "allVendors": [
+        "klaviyo"
+      ]
+    },
+    {
+      "id": "SHOP-044",
+      "category": "Food",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 3,
+      "totalLegacyFindings": 5,
+      "criticalCount": 1,
+      "survivalScore": 34,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "klaviyo",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-045",
+      "category": "Fitness",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 8,
+      "totalLegacyFindings": 19,
+      "criticalCount": 7,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "gorgias",
+        "recharge",
+        "signifyd",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "bing_uet",
+        "ga4_gads",
+        "gorgias",
+        "klaviyo",
+        "meta_pixel",
+        "pinterest_tag",
+        "rebuy",
+        "recharge",
+        "reddit_pixel",
+        "signifyd",
+        "snap_pixel",
+        "tiktok_pixel",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-046",
+      "category": "Fitness",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 9,
+      "totalLegacyFindings": 16,
+      "criticalCount": 4,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "rebuy",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "bing_uet",
+        "ga4_gads",
+        "klaviyo",
+        "meta_pixel",
+        "rebuy",
+        "refersion",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-047",
+      "category": "Apparel",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 10,
+      "totalLegacyFindings": 14,
+      "criticalCount": 0,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "gorgias",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "gorgias",
+        "klaviyo",
+        "unknown_scripttag",
+        "yotpo",
+        "yottaa"
+      ]
+    },
+    {
+      "id": "SHOP-048",
+      "category": "Apparel",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 9,
+      "totalLegacyFindings": 10,
+      "criticalCount": 0,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "klaviyo",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-049",
+      "category": "Tech",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 14,
+      "totalLegacyFindings": 15,
+      "criticalCount": 0,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "klaviyo",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "klaviyo",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-050",
+      "category": "Tech",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 7,
+      "totalLegacyFindings": 12,
+      "criticalCount": 2,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "gorgias",
+        "unknown_scripttag",
+        "yotpo"
+      ],
+      "allVendors": [
+        "bing_uet",
+        "ga4_gads",
+        "gorgias",
+        "klaviyo",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-051",
+      "category": "Tech",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 2,
+      "totalLegacyFindings": 10,
+      "criticalCount": 5,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "bing_uet",
+        "ga4_gads",
+        "klaviyo",
+        "meta_pixel",
+        "pinterest_tag",
+        "tiktok_pixel",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-052",
+      "category": "Tech",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 4,
+      "totalLegacyFindings": 8,
+      "criticalCount": 0,
+      "survivalScore": 28,
+      "grade": "F",
+      "asyncVendors": [
+        "klaviyo",
+        "unknown_scripttag",
+        "yotpo"
+      ],
+      "allVendors": [
+        "klaviyo",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-053",
+      "category": "Outdoor",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 2,
+      "totalLegacyFindings": 2,
+      "criticalCount": 0,
+      "survivalScore": 76,
+      "grade": "C",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-054",
+      "category": "Outdoor",
+      "region": "UK",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 0,
+      "totalLegacyFindings": 1,
+      "criticalCount": 1,
+      "survivalScore": 76,
+      "grade": "D",
+      "asyncVendors": [],
+      "allVendors": [
+        "ga4_gads"
+      ]
+    },
+    {
+      "id": "SHOP-055",
+      "category": "Outdoor",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 10,
+      "totalLegacyFindings": 13,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "rebuy",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "ga4_gads",
+        "rebuy",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-056",
+      "category": "Pets",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 9,
+      "totalLegacyFindings": 11,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "gorgias",
+        "recharge",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "bing_uet",
+        "gorgias",
+        "klaviyo",
+        "recharge",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-057",
+      "category": "Jewelry",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 8,
+      "totalLegacyFindings": 9,
+      "criticalCount": 0,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "klaviyo",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "klaviyo",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-058",
+      "category": "Jewelry",
+      "region": "DE",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 4,
+      "totalLegacyFindings": 9,
+      "criticalCount": 4,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "bing_uet",
+        "ga4_gads",
+        "klaviyo",
+        "meta_pixel",
+        "tiktok_pixel",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-059",
+      "category": "Jewelry",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 6,
+      "totalLegacyFindings": 7,
+      "criticalCount": 0,
+      "survivalScore": 22,
+      "grade": "F",
+      "asyncVendors": [
+        "gorgias",
+        "rebuy",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "gorgias",
+        "klaviyo",
+        "rebuy",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-060",
+      "category": "Eyewear",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 7,
+      "totalLegacyFindings": 11,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "unknown_scripttag",
+        "yotpo"
+      ],
+      "allVendors": [
+        "attentive",
+        "ga4_gads",
+        "klaviyo",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-061",
+      "category": "Jewelry",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 3,
+      "totalLegacyFindings": 4,
+      "criticalCount": 0,
+      "survivalScore": 58,
+      "grade": "D",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "omnisend",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-062",
+      "category": "Jewelry",
+      "region": "DE",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 2,
+      "totalLegacyFindings": 5,
+      "criticalCount": 2,
+      "survivalScore": 22,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "bing_uet",
+        "ga4_gads",
+        "gorgias",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-063",
+      "category": "Apparel",
+      "region": "DE",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 0,
+      "totalLegacyFindings": 3,
+      "criticalCount": 2,
+      "survivalScore": 46,
+      "grade": "D",
+      "asyncVendors": [],
+      "allVendors": [
+        "ga4_gads",
+        "klaviyo",
+        "pinterest_tag"
+      ]
+    },
+    {
+      "id": "SHOP-064",
+      "category": "Stationery",
+      "region": "EU",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 5,
+      "totalLegacyFindings": 7,
+      "criticalCount": 1,
+      "survivalScore": 10,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "judgeme",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-065",
+      "category": "Stationery",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 2,
+      "totalLegacyFindings": 2,
+      "criticalCount": 0,
+      "survivalScore": 76,
+      "grade": "C",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-066",
+      "category": "Tech",
+      "region": "CA",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 1,
+      "totalLegacyFindings": 2,
+      "criticalCount": 0,
+      "survivalScore": 82,
+      "grade": "B",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "klaviyo",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-067",
+      "category": "Apparel",
+      "region": "UK",
+      "hasWebPixelsManager": false,
+      "asyncLoadCount": 0,
+      "totalLegacyFindings": 1,
+      "criticalCount": 0,
+      "survivalScore": 94,
+      "grade": "B",
+      "asyncVendors": [],
+      "allVendors": [
+        "klaviyo"
+      ]
+    },
+    {
+      "id": "SHOP-068",
+      "category": "Apparel",
+      "region": "EU",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 0,
+      "totalLegacyFindings": 6,
+      "criticalCount": 4,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [],
+      "allVendors": [
+        "bing_uet",
+        "klaviyo",
+        "meta_pixel",
+        "pinterest_tag",
+        "tiktok_pixel",
+        "zendesk"
+      ]
+    },
+    {
+      "id": "SHOP-069",
+      "category": "Footwear",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 10,
+      "totalLegacyFindings": 13,
+      "criticalCount": 2,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "klaviyo",
+        "meta_pixel",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-070",
+      "category": "Footwear",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 9,
+      "totalLegacyFindings": 12,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "rebuy",
+        "unknown_scripttag",
+        "yotpo"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "klaviyo",
+        "rebuy",
+        "unknown_scripttag",
+        "yotpo"
+      ]
+    },
+    {
+      "id": "SHOP-071",
+      "category": "Footwear",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 12,
+      "totalLegacyFindings": 17,
+      "criticalCount": 4,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "bing_uet",
+        "ga4_gads",
+        "klaviyo",
+        "pinterest_tag",
+        "reddit_pixel",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-072",
+      "category": "Footwear",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 9,
+      "totalLegacyFindings": 13,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "ga4_gads",
+        "gorgias",
+        "klaviyo",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-073",
+      "category": "Apparel",
+      "region": "US",
+      "hasWebPixelsManager": false,
+      "asyncLoadCount": 0,
+      "totalLegacyFindings": 1,
+      "criticalCount": 1,
+      "survivalScore": 76,
+      "grade": "D",
+      "asyncVendors": [],
+      "allVendors": [
+        "ga4_gads"
+      ]
+    },
+    {
+      "id": "SHOP-074",
+      "category": "Apparel",
+      "region": "US",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 11,
+      "totalLegacyFindings": 13,
+      "criticalCount": 1,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "gorgias",
+        "klaviyo",
+        "recharge",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "gorgias",
+        "klaviyo",
+        "recharge",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-075",
+      "category": "Apparel",
+      "region": "UK",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 2,
+      "totalLegacyFindings": 4,
+      "criticalCount": 1,
+      "survivalScore": 46,
+      "grade": "D",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "ga4_gads",
+        "klaviyo",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-076",
+      "category": "Apparel",
+      "region": "UK",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 5,
+      "totalLegacyFindings": 9,
+      "criticalCount": 2,
+      "survivalScore": 0,
+      "grade": "F",
+      "asyncVendors": [
+        "attentive",
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "attentive",
+        "ga4_gads",
+        "klaviyo",
+        "meta_pixel",
+        "unknown_scripttag"
+      ]
+    },
+    {
+      "id": "SHOP-077",
+      "category": "Outdoor",
+      "region": "UK",
+      "hasWebPixelsManager": true,
+      "asyncLoadCount": 2,
+      "totalLegacyFindings": 3,
+      "criticalCount": 0,
+      "survivalScore": 70,
+      "grade": "C",
+      "asyncVendors": [
+        "unknown_scripttag"
+      ],
+      "allVendors": [
+        "klaviyo",
+        "unknown_scripttag"
+      ]
+    }
+  ]
+}
