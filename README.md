@@ -7,6 +7,13 @@ Zero-dependency scanner, GitHub Action, and sandboxed **Customer Events Web Pixe
 
 > Need an instant browser report with tailored pixel IDs, CWE-1236-safe CSV inventory, and printable A4 client checklist? Try the free hosted scanner at **[liebreichsoftware.com/tools/shopify-scripttag-rescue/](https://liebreichsoftware.com/tools/shopify-scripttag-rescue/)**.
 
+## March 1, 2027 Extinction Index (`2026-12-30` · 61 Days to Cutoff)
+
+We politely scanned **545 public DTC brand candidates** (`317` cleanly skipped at bot walls, `120` non-Shopify/headless, **`N = 77` confirmed live SSR Shopify storefronts**):
+- **`84.4%` (`65 / 77`, 95% Wilson CI `74.7%–90.9%`)** still ship **`>= 1` legacy `asyncLoad` ScriptTag** (`428` instances, `6.58` tags/exposed store).
+- **Dual-Stack Blindspot:** **`65 / 65` (`100.0%`)** of exposed stores already load `web-pixels-manager` / `trekkie`.
+- Full anonymized dataset (`SHOP-001`–`SHOP-077`), vendor CSV, and standalone `--domains-file` runner: **[`data/extinction-index-2027/`](data/extinction-index-2027/)** · Release **[`v2.1.0`](https://github.com/Liebreich-Software/shopify-scripttag-rescue/releases/tag/v2.1.0)**.
+
 ## Quickstart (Zero Dependencies — Python 3.10+ Stdlib)
 
 ```bash
@@ -45,7 +52,8 @@ Included Apache-2.0 templates in [`templates/customer-events/`](templates/custom
 ## Hosted Scanner & Optional Migration Pack
 
 - Free read-only web scanner (EN/DE, zero data stored): **[liebreichsoftware.com/tools/shopify-scripttag-rescue/](https://liebreichsoftware.com/tools/shopify-scripttag-rescue/)**
-- Optional one-time tailored Migration Pack ZIP (€49 final price, § 19 UStG) & Multi-Store Drift Monitor (€19/mo) are offered directly on the hosted page.
+- Optional one-time tailored Migration Pack ZIP (€49 final price, Steuerbefreiung für Kleinunternehmer gemäß § 19 UStG.) & Multi-Store Drift Monitor (€19/mo) are offered directly on the hosted page.
+- **Air-Gapped Self-Host Docker Kit (`€490/yr` Single · `€1,490/yr` Agency, Steuerbefreiung für Kleinunternehmer gemäß § 19 UStG.):** [Liebreich-Software/liebreich-selfhost-kit](https://github.com/Liebreich-Software/liebreich-selfhost-kit) (bundles offline ScriptTag Rescue + German KoSIT v1.6.3 E-Rechnung validator).
 
 ## Verification
 
