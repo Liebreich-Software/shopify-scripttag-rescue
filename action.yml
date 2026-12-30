@@ -1,0 +1,63 @@
+name: Shopify ScriptTag 2027 Rescue Scan
+description: Scan a public Shopify storefront for deprecated asyncLoad ScriptTags before the March 1, 2027 cutoff.
+author: Liebreich Software
+branding:
+  icon: shield
+  color: blue
+inputs:
+  url:
+    description: Public HTTPS Shopify storefront URL or domain (e.g. store.myshopify.com)
+    required: false
+    default: ""
+  html_file:
+    description: Local HTML snapshot file to scan offline (zero network egress)
+    required: false
+    default: ""
+  fail_on_findings:
+    description: Exit non-zero if deprecated asyncLoad ScriptTags or legacy tracking pixels are found
+    required: false
+    default: "false"
+outputs:
+  findings_count:
+    description: Number of deprecated ScriptTags or legacy pixels detected
+    value: ${{ steps.scan.outputs.findings_count }}
+  asyncload_count:
+    description: Number of Shopify asyncLoad ScriptTags detected
+    value: ${{ steps.scan.outputs.asyncload_count }}
+  grade:
+    description: Survival grade (A-F, or N/A if non-Shopify)
+    value: ${{ steps.scan.outputs.grade }}
+runs:
+  using: composite
+  steps:
+    - name: Run zero-dependency ScriptTag Rescue scanner
+      id: scan
+      shell: bash
+      env:
+        INPUT_URL: ${{ inputs.url }}
+        INPUT_HTML_FILE: ${{ inputs.html_file }}
+        INPUT_FAIL_ON_FINDINGS: ${{ inputs.fail_on_findings }}
+      run: |
+        set -euo pipefail
+        ARGS=()
+        if [ -n "$INPUT_HTML_FILE" ]; then
+          ARGS+=(--html-file "$INPUT_HTML_FILE")
+        elif [ -n "$INPUT_URL" ]; then
+          ARGS+=(--url "$INPUT_URL")
+        else
+          echo "::error::Provide either 'url' or 'html_file'." >&2
+          exit 2
+        fi
+        ARGS+=(--json)
+        if [ "$INPUT_FAIL_ON_FINDINGS" = "true" ]; then
+          ARGS+=(--fail-on-findings)
+        fi
+        OUT=$(python3 "${{ github.action_path }}/scanner/scan_scripttags.py" "${ARGS[@]}")
+        echo "$OUT"
+        python3 - "$OUT" >> "$GITHUB_OUTPUT" <<'PY'
+        import json, sys
+        d = json.loads(sys.argv[1])
+        print(f"findings_count={d['counts']['total']}")
+        print(f"asyncload_count={d['counts']['asyncLoadScriptTags']}")
+        print(f"grade={d['grade']}")
+        PY
